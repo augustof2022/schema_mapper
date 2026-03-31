@@ -113,7 +113,7 @@ def load_source(filepath, file_type=None, sheet_name=None, table_name=None):
             usable_path, encoding, converted = detect_and_convert_encoding(filepath)
             metadata["encoding"] = encoding
             metadata["encoding_converted"] = converted
-            df = con.execute(f"SELECT * FROM read_csv_auto('{usable_path}')").fetchdf()
+            df = pd.read_csv(usable_path, encoding="utf-8", on_bad_lines="skip")
 
         elif ft == "excel":
             # DuckDB doesn't natively read Excel — use pandas
