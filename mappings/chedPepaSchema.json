@@ -1,0 +1,184 @@
+[
+  {
+    "target": "PRIORITY GROUP",
+    "source": "PRIORITY GROUP",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "REGION",
+    "source": "REGION",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "PROVINCE",
+    "source": "PROVINCE",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "CITY/MUNICIPALITY",
+    "source": "CITY/MUNICIPALITY",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "CONG_DIST_NAME",
+    "source": "CONG_DIST_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "BARANGAY",
+    "source": "BARANGAY",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "HH_ID",
+    "source": "HH_ID",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "ENTRY_ID",
+    "source": "ENTRY_ID",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "PHILSYS_ID",
+    "source": "PHILSYS_ID",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "GRANTEE_NAME",
+    "source": "GRANTEE_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "LAST_NAME",
+    "source": "LAST_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "FIRST_NAME",
+    "source": "FIRST_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "MIDDLE_NAME",
+    "source": "MIDDLE_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "EXT_NAME",
+    "source": "EXT_NAME",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "BIRTHDAY",
+    "source": "BIRTHDAY",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "AGE",
+    "source": "AGE",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "SEX",
+    "source": "SEX",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "SOLO_PARENT (YES/NO)",
+    "source": "SOLO_PARENT (YES/NO)",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "SOLO_PARENT_TYPE (PARENT/DEPENDENT)",
+    "source": "SOLO_PARENT_TYPE (PARENT/DEPENDENT)",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "IP_AFFILIATION",
+    "source": "IP_AFFILIATION",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "DISABILITY_TYPES",
+    "source": "DISABILITY_TYPES",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "ATTENDING SCHOOL (YES/NO)",
+    "source": "ATTENDING SCHOOL (YES/NO)",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "ACTUAL EDUC LEVEL",
+    "source": "ACTUAL EDUC LEVEL",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "NAME_OF_SUCS/LUCS",
+    "source": "NAME_OF_SUCS/LUCS",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "CONTACT NUMBER",
+    "source": "CONTACT NUMBER",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  },
+  {
+    "target": "EMAIL ADDRESS",
+    "source": "EMAIL ADDRESS",
+    "match_type": "exact",
+    "confidence": 100,
+    "default": null
+  }
+]

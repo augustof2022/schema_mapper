@@ -1,0 +1,161 @@
+{
+  "name": "Copy of CompreLlist_CHEDUnifast -library sample",
+  "columns": [
+    {
+      "name": "PRIORITY GROUP",
+      "type": "text",
+      "position": 0,
+      "nullable": true
+    },
+    {
+      "name": "REGION",
+      "type": "text",
+      "position": 1,
+      "nullable": false
+    },
+    {
+      "name": "PROVINCE",
+      "type": "text",
+      "position": 2,
+      "nullable": false
+    },
+    {
+      "name": "CITY/MUNICIPALITY",
+      "type": "text",
+      "position": 3,
+      "nullable": false
+    },
+    {
+      "name": "CONG_DIST_NAME",
+      "type": "text",
+      "position": 4,
+      "nullable": false
+    },
+    {
+      "name": "BARANGAY",
+      "type": "float",
+      "position": 5,
+      "nullable": true
+    },
+    {
+      "name": "HH_ID",
+      "type": "float",
+      "position": 6,
+      "nullable": true
+    },
+    {
+      "name": "ENTRY_ID",
+      "type": "float",
+      "position": 7,
+      "nullable": true
+    },
+    {
+      "name": "PHILSYS_ID",
+      "type": "float",
+      "position": 8,
+      "nullable": false
+    },
+    {
+      "name": "GRANTEE_NAME",
+      "type": "float",
+      "position": 9,
+      "nullable": true
+    },
+    {
+      "name": "LAST_NAME",
+      "type": "float",
+      "position": 10,
+      "nullable": true
+    },
+    {
+      "name": "FIRST_NAME",
+      "type": "float",
+      "position": 11,
+      "nullable": true
+    },
+    {
+      "name": "MIDDLE_NAME",
+      "type": "float",
+      "position": 12,
+      "nullable": true
+    },
+    {
+      "name": "EXT_NAME",
+      "type": "float",
+      "position": 13,
+      "nullable": true
+    },
+    {
+      "name": "BIRTHDAY",
+      "type": "float",
+      "position": 14,
+      "nullable": true
+    },
+    {
+      "name": "AGE",
+      "type": "float",
+      "position": 15,
+      "nullable": true
+    },
+    {
+      "name": "SEX",
+      "type": "text",
+      "position": 16,
+      "nullable": true
+    },
+    {
+      "name": "SOLO_PARENT (YES/NO)",
+      "type": "text",
+      "position": 17,
+      "nullable": false
+    },
+    {
+      "name": "SOLO_PARENT_TYPE (PARENT/DEPENDENT)",
+      "type": "text",
+      "position": 18,
+      "nullable": false
+    },
+    {
+      "name": "IP_AFFILIATION",
+      "type": "text",
+      "position": 19,
+      "nullable": false
+    },
+    {
+      "name": "DISABILITY_TYPES",
+      "type": "text",
+      "position": 20,
+      "nullable": false
+    },
+    {
+      "name": "ATTENDING SCHOOL (YES/NO)",
+      "type": "text",
+      "position": 21,
+      "nullable": true
+    },
+    {
+      "name": "ACTUAL EDUC LEVEL",
+      "type": "text",
+      "position": 22,
+      "nullable": true
+    },
+    {
+      "name": "NAME_OF_SUCS/LUCS",
+      "type": "float",
+      "position": 23,
+      "nullable": true
+    },
+    {
+      "name": "CONTACT NUMBER",
+      "type": "float",
+      "position": 24,
+      "nullable": false
+    },
+    {
+      "name": "EMAIL ADDRESS",
+      "type": "float",
+      "position": 25,
+      "nullable": false
+    }
+  ]
+}

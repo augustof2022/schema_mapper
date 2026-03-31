@@ -1,0 +1,237 @@
+════════════════════════════════════════════════════════════
+  DATA SUMMARY REPORT
+  REGION I ENDORSEMENT LIST FOR CHED
+════════════════════════════════════════════════════════════
+  As-of Date:      2026-03-23
+  Source System:   https://bit.ly/408Ce9C
+  Extract Freq:    N/A
+  Notes:           Auto-generated (no custom config)
+  Generated:       2026-03-27 07:56:33
+
+  FILE INFO
+  File name:       REGION I LIST CHED PRESCRIBE TEMP.csv
+  File size:       1.57 MB
+  File type:       csv
+  Encoding:        utf_8
+  Rows:            9,390
+  Columns:         26
+════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+
+## Row & Column Stats
+
+  Total rows:      9,390
+  Total columns:   26
+  Memory usage:    7.73 MB
+
+  object: 13 column(s)
+  float64: 11 column(s)
+  int64: 2 column(s)
+
+────────────────────────────────────────────────────────────
+
+## Schema Overview
+
+  #    Column                         Type       Nulls    Unique      Sample Values
+  ───────────────────────────────────────────────────────────────────────────────────
+  1    PRIORITY GROUP                 float64    100.0%   0           
+  2    REGION                         object     0.0%     1           REGION I
+  3    PROVINCE                       object     0.0%     4           ILOCOS NORTE, ILOCOS SUR, LA UNION, PANGASINAN
+  4    CITY/MUNICIPALITY              object     0.0%     126         BACARRA, BADOC, BANGUI, BURGOS, CITY OF BATAC
+  5    CONG_DIST_NAME                 float64    100.0%   0           
+  6    BARANGAY                       object     0.0%     1765        CASILIAN, CABUSLIGAN, CABARUAN, NAMBARAN, PANINAAN
+  7    HH_ID                          object     0.0%     8443        0100001916185, 0100002676958, 0100003177485, 01000...
+  8    ENTRY_ID                       int64      0.0%     9390        420787822, 420810969, 420822701, 420834113, 420834...
+  9    PHILSYS_ID                     float64    100.0%   0           
+  10   GRANTEE_NAME                   float64    100.0%   0           
+  11   LAST_NAME                      object     0.0%     4125        BAGAOISAN, RUANO, RAMIL, MANUEL, VILORIA
+  12   FIRST_NAME                     object     0.0%     6205        MARIE COLLEEN, MERRY JOY, CHRISTIAN, GWYNETH QUEEN...
+  13   MIDDLE_NAME                    object     0.0%     4447        AGAS, RAMISCAL, DAGUIO, ACIDERA, LANDUAY
+  14   EXT_NAME                       object     99.3%    2           JR., III
+  15   BIRTHDAY                       object     0.0%     4075        25-July-07, 8-Sep-07, 11-Aug-07, 18-Aug-07, 7-Sep-...
+  16   AGE                            int64      0.0%     40          18, 19, 20, 17, 22
+  17   SEX                            object     0.0%     2           FEMALE, MALE
+  18   SOLO_PARENT (YES/NO)           float64    100.0%   0           
+  19   SOLO_PARENT_TYPE (PARENT/DEPENDENT) float64    100.0%   0           
+  20   IP_AFFILIATION                 float64    100.0%   0           
+  21   DISABILITY_TYPES               float64    100.0%   0           
+  22   ATTENDING SCHOOL (YES/NO)      float64    100.0%   0           
+  23   ACTUAL EDUC LEVEL              object     0.5%     6           1ST YEAR COLLEGE, 2ND YEAR COLLEGE, 3RD YEAR COLLE...
+  24   NAME_OF_SUCS/LUCS              object     0.1%     2034        DATA CENTER COLLEGE OF THE PHILIPPINES, DIVINE WOR...
+  25   CONTACT NUMBER                 float64    100.0%   0           
+  26   EMAIL ADDRESS                  float64    100.0%   0           
+
+────────────────────────────────────────────────────────────
+
+## Null Analysis
+
+  Threshold: 5%
+
+  Column                         Nulls      Pct        Status
+  ─────────────────────────────────────────────────────────────────
+  PRIORITY GROUP                 9,390      100.0     % ⚠️ FLAGGED
+  REGION                         0          0.0       % ✅ OK
+  PROVINCE                       0          0.0       % ✅ OK
+  CITY/MUNICIPALITY              0          0.0       % ✅ OK
+  CONG_DIST_NAME                 9,390      100.0     % ⚠️ FLAGGED
+  BARANGAY                       0          0.0       % ✅ OK
+  HH_ID                          0          0.0       % ✅ OK
+  ENTRY_ID                       0          0.0       % ✅ OK
+  PHILSYS_ID                     9,390      100.0     % ⚠️ FLAGGED
+  GRANTEE_NAME                   9,390      100.0     % ⚠️ FLAGGED
+  LAST_NAME                      0          0.0       % ✅ OK
+  FIRST_NAME                     0          0.0       % ✅ OK
+  MIDDLE_NAME                    0          0.0       % ✅ OK
+  EXT_NAME                       9,326      99.3      % ⚠️ FLAGGED
+  BIRTHDAY                       0          0.0       % ✅ OK
+  AGE                            0          0.0       % ✅ OK
+  SEX                            0          0.0       % ✅ OK
+  SOLO_PARENT (YES/NO)           9,390      100.0     % ⚠️ FLAGGED
+  SOLO_PARENT_TYPE (PARENT/DEPENDENT) 9,390      100.0     % ⚠️ FLAGGED
+  IP_AFFILIATION                 9,390      100.0     % ⚠️ FLAGGED
+  DISABILITY_TYPES               9,390      100.0     % ⚠️ FLAGGED
+  ATTENDING SCHOOL (YES/NO)      9,390      100.0     % ⚠️ FLAGGED
+  ACTUAL EDUC LEVEL              49         0.5       % ✅ OK
+  NAME_OF_SUCS/LUCS              14         0.1       % ✅ OK
+  CONTACT NUMBER                 9,390      100.0     % ⚠️ FLAGGED
+  EMAIL ADDRESS                  9,390      100.0     % ⚠️ FLAGGED
+
+────────────────────────────────────────────────────────────
+
+## Duplicate Check
+
+  Key columns: ENTRY_ID
+  Duplicate rows:  0
+  Status:          ✅ NO DUPLICATES
+
+────────────────────────────────────────────────────────────
+
+## Value Distribution
+
+### REGION (1 unique)
+  Value                                    Count        Pct
+  ──────────────────────────────────────────────────────────
+  REGION I                                 9,390        100.0%
+
+### PROVINCE (4 unique)
+  Value                                    Count        Pct
+  ──────────────────────────────────────────────────────────
+  PANGASINAN                               5,181        55.2%
+  LA UNION                                 2,411        25.7%
+  ILOCOS SUR                               1,236        13.2%
+  ILOCOS NORTE                             562          6.0%
+
+### EXT_NAME (2 unique)
+  Value                                    Count        Pct
+  ──────────────────────────────────────────────────────────
+  JR.                                      58           0.6%
+  III                                      6            0.1%
+
+### SEX (2 unique)
+  Value                                    Count        Pct
+  ──────────────────────────────────────────────────────────
+  FEMALE                                   5,716        60.9%
+  MALE                                     3,674        39.1%
+
+### ACTUAL EDUC LEVEL (6 unique)
+  Value                                    Count        Pct
+  ──────────────────────────────────────────────────────────
+  1ST YEAR COLLEGE                         4,499        47.9%
+  2ND YEAR COLLEGE                         2,381        25.4%
+  3RD YEAR COLLEGE                         1,610        17.1%
+  4TH YEAR COLLEGE                         825          8.8%
+  5TH YEAR COLLEGE                         25           0.3%
+  Vocational                               1            0.0%
+
+
+────────────────────────────────────────────────────────────
+
+## Numeric Summary
+
+### PRIORITY GROUP
+  No valid numeric data
+### CONG_DIST_NAME
+  No valid numeric data
+### ENTRY_ID
+  Count:    9,390
+  Min:      374465.00
+  Max:      468094769.00
+  Mean:     148354654.24
+  Median:   34180553.00
+  Std Dev:  178166886.11
+  P25:     28981910.00
+  P50:     34180553.00
+  P75:     402897973.75
+  P90:     420868484.70
+
+### PHILSYS_ID
+  No valid numeric data
+### GRANTEE_NAME
+  No valid numeric data
+### AGE
+  Count:    9,390
+  Min:      4.00
+  Max:      59.00
+  Mean:     19.38
+  Median:   19.00
+  Std Dev:  1.96
+  P25:     18.00
+  P50:     19.00
+  P75:     20.00
+  P90:     21.00
+
+### SOLO_PARENT (YES/NO)
+  No valid numeric data
+### SOLO_PARENT_TYPE (PARENT/DEPENDENT)
+  No valid numeric data
+### IP_AFFILIATION
+  No valid numeric data
+### DISABILITY_TYPES
+  No valid numeric data
+
+────────────────────────────────────────────────────────────
+
+## Cross Tabulation
+
+  Rows: REGION | Columns: PROVINCE | Agg: count
+
+PROVINCE  ILOCOS NORTE  ILOCOS SUR  LA UNION  PANGASINAN   All
+REGION                                                        
+REGION I           562        1236      2411        5181  9390
+All                562        1236      2411        5181  9390
+
+────────────────────────────────────────────────────────────
+
+## Group Summary
+
+  Grouped by: REGION
+
+          Count  Sum PRIORITY GROUP  Avg PRIORITY GROUP
+REGION                                                 
+REGION I      0                 0.0                 NaN
+
+────────────────────────────────────────────────────────────
+
+## Sample Rows (first, n=10)
+
+   PRIORITY GROUP    REGION      PROVINCE CITY/MUNICIPALITY  CONG_DIST_NAME    BARANGAY                 HH_ID   ENTRY_ID  PHILSYS_ID  GRANTEE_NAME  LAST_NAME      FIRST_NAME MIDDLE_NAME EXT_NAME    BIRTHDAY  AGE     SEX  SOLO_PARENT (YES/NO)  SOLO_PARENT_TYPE (PARENT/DEPENDENT)  IP_AFFILIATION  DISABILITY_TYPES  ATTENDING SCHOOL (YES/NO) ACTUAL EDUC LEVEL                       NAME_OF_SUCS/LUCS  CONTACT NUMBER  EMAIL ADDRESS
+0             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    CASILIAN         0100001916185  420787822         NaN           NaN  BAGAOISAN   MARIE COLLEEN        AGAS      NaN  25-July-07   18  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE  DATA CENTER COLLEGE OF THE PHILIPPINES             NaN            NaN
+1             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN  CABUSLIGAN         0100002676958  420810969         NaN           NaN      RUANO       MERRY JOY    RAMISCAL      NaN    8-Sep-07   18  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE            DIVINE WORD COLLEGE OF LAOAG             NaN            NaN
+2             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    CABARUAN         0100003177485  420822701         NaN           NaN      RAMIL       CHRISTIAN      DAGUIO      NaN   11-Aug-07   18    MALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE            DIVINE WORD COLLEGE OF LAOAG             NaN            NaN
+3             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    NAMBARAN         0100003642464  420834113         NaN           NaN     MANUEL   GWYNETH QUEEN     ACIDERA      NaN   18-Aug-07   18  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE              NORTHERN CHRISTIAN COLLEGE             NaN            NaN
+4             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    NAMBARAN         0100003642471  420834118         NaN           NaN    VILORIA         JO-ANIE     LANDUAY      NaN    7-Sep-06   19  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  2ND YEAR COLLEGE         MARIANO MARCOS STATE UNIVERSITY             NaN            NaN
+5             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    PANINAAN         0100003643553  420834144         NaN           NaN      CALMA    JHODEL SHANE   VERDADERO      NaN   31-Oct-05   20    MALE                   NaN                                  NaN             NaN               NaN                        NaN  2ND YEAR COLLEGE  DATA CENTER COLLEGE OF THE PHILIPPINES             NaN            NaN
+6             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN     LIBTONG         0100004655647  420861267         NaN           NaN    SORIANO    JAMILA KEITH       NUVAL      NaN   31-Jan-07   18  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE  DATA CENTER COLLEGE OF THE PHILIPPINES             NaN            NaN
+7             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN        BANI  012802001-6099-00030   31715008         NaN           NaN     GALIZA       CHOSNNIEL    DE HITTA      NaN   26-Nov-08   17    MALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE                                    MMSU             NaN            NaN
+8             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN        BANI  012802001-6099-00089   31773314         NaN           NaN      RAMOS  CRISALYN ANGEL     TUMAMAO      NaN   10-May-07   18  FEMALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE           DIVINE WORLD COLLEGE OF LAOAG             NaN            NaN
+9             NaN  REGION I  ILOCOS NORTE           BACARRA             NaN    CABARUAN  012802003-2-02088652  402238172         NaN           NaN      AFAGA       CHRISTIAN    BARANDOC      NaN   29-Dec-06   18    MALE                   NaN                                  NaN             NaN               NaN                        NaN  1ST YEAR COLLEGE             NORTHERN WESTERN UNIVERSITY             NaN            NaN
+
+────────────────────────────────────────────────────────────
+
+## Correlation Matrix
+
+  Pairs with |r| ≥ 0.3:
+  No pairs above threshold.
+
+────────────────────────────────────────────────────────────
